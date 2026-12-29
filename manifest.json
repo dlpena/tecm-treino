@@ -1,0 +1,17 @@
+{
+  "name": "TECM Treino",
+  "short_name": "TECM Treino",
+  "description": "Treino de questões para o título de Clínica Médica.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "icons": [
+    { "src": "icones/icone_192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone_512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
